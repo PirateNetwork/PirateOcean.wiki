@@ -1,4 +1,4 @@
-If you've run any Zcash or Komodo full wallet in the past then running this wallet after extraction is ultra-simple. If not, there is only 1-2 extra steps.
+If you've run any Zcash or Komodo full wallet in the past then running this wallet after extraction is ultra-simple. If not, there is only 2 small extra steps.
 
 ##### If you've run any Zcash or Komodo full wallet before:
 ###### Windows users:
