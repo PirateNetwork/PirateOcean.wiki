@@ -2,4 +2,4 @@
 
 When you see this error, you have encountered a rare occurrence where a corrupted block in your files has caused an error.
 
-The fix for this is either runing the wallet again in `reindex` mode or, in the most extreme case, a full chain sync
+The fix for this is either running the wallet again in `reindex` mode or, in the most extreme case, a full chain sync
