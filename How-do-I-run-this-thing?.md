@@ -14,11 +14,11 @@ _For the all future runs_, open terminal, drag the app into terminal, hit Return
 ##### b) If you've never run any Zcash or Komodo full wallet before:
 The params files are ~2GB in total size, so they may take a while to download.
 ###### Windows users:
-Download https://github.com/PirateNetwork/PirateOcean/releases/download/v4.0.0-alpha1/wget64.exe  
-Download https://github.com/PirateNetwork/PirateOcean/releases/download/v4.0.0-alpha1/fetch-params.bat **to the same folder**  
+Download https://github.com/PirateNetwork/PirateOcean/releases/download/release_df8e111/wget64.exe  
+Download https://github.com/PirateNetwork/PirateOcean/releases/download/release_df8e111/fetch-params.bat **to the same folder**  
 open cmd, drag the fetch-params.bat into cmd, hit Return/Enter  
 do as a) above.
 ###### Mac/Linux users:
-Download https://github.com/PirateNetwork/PirateOcean/releases/download/v4.0.0-alpha1/fetch-params.sh  
+Download https://github.com/PirateNetwork/PirateOcean/releases/download/release_df8e111/fetch-params.sh  
 open terminal, drag the fetch-params.sh into terminal, hit Return/Enter  
 do as a) above
